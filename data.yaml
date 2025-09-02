@@ -1,0 +1,15 @@
+settings:
+  enabled: true
+systems:
+  system-one:
+    nodes:
+      node1:
+        services:
+          service1:
+            enabled: true
+            running: true
+      node2:
+        services:
+          service1:
+            enabled: true
+            running: true
